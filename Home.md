@@ -2,6 +2,7 @@
 
 Onderwerpen:
 
-[Projectgroep](https://github.com/rauwerda/MBR-UvA/wiki/Automatische-Sampler)
-Automatische sampler
+* [Automatische sampler](https://github.com/rauwerda/MBR-UvA/wiki/Automatische-Sampler)
+* [Projectgroep](https://github.com/rauwerda/MBR-UvA/wiki/Projectgroep)
+
 
