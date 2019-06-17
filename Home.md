@@ -3,7 +3,7 @@
 ```
 Onderwerpen:
 
-Projectgroep
+[Projectgroep](https://github.com/rauwerda/MBR-UvA/wiki/Automatische-Sampler)
 Automatische sampler
 
 ```
