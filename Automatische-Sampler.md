@@ -19,5 +19,9 @@
   * We houden elkaar op de hoogte van de ontwikkelingen.
 ## 24 juni 2019 Bezoek Schermerhorn
    *  Coos, John (muskusratbestrijding), Tjeerd, Daan (Technologiecentrum), Han, Rob.
+   *  Botenloods:
+        *  Grote boten; diesel intercoolers, 30 cm diep. Komt ongeveer overal doorheen, maar wervelt de bodem op een heftige manier op.
+        *  Middenmaat boot met buitenboord motor, diepgang > 30cm door motor;
+        *  Canadese kano, 12-13 cm diepgang, John is een halve tot een hele dag met de kano weg. Als je niet speurt is 10 km varen per dag met een electromotor makkelijk haalbaar. Lang niet alle wateren in de Schermer en in de Eilandpolder zijn met de kano bevaarbaar.
    *  Bezoek aan Schermerpolder en Eilandpolder (varen).
 
