@@ -27,7 +27,7 @@
         *  Electrische kano van Coos is momenteel kapot.
         *  Coos: met de hengel kun je met z'n tweeen nu per dag 5 km kade sampelen.
    *  Bezoek aan Schermerpolder 
-        *  Kavels zijn opgedeeld in 120 * 800 m. De 120 m stukken zijn goed bevaarbaar, brede tocht van 4-5 m. De kavelsloten zijn 1 m en met een kano niet bevaarbaar. Schouw: 1x per jaar, aan het einde van de zomer zijn de sloten helemaal dichtgegroeid. Er zitten wel muskusratten.
+        *  Kavels zijn opgedeeld in 120 * 800 m. De 120 m stukken zijn goed bevaarbaar, brede tocht van 4-5 m. De kavelsloten zijn 1 m en met een kano niet bevaarbaar. Schouw: 1x per jaar, aan het einde van de zomer zijn de sloten helemaal dichtgegroeid. Er zitten wel muskusratten. ![](https://github.com/rauwerda/MBR-UvA/blob/master/fotos-telefoon%20459.jpg)
  
 
 en Eilandpolder (varen).
