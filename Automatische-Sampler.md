@@ -16,5 +16,8 @@
 * Gesprek met Lennaert Zonneveld en Tim Hoevenaars.
   * Gesproken over de sampler op een vliegende drone; ontwerpaspecten.
   * UvA is bereid een experiment met spoelen na een positieve sample te testen op eDNA 
-  * We houden elkaar op de hoogte van de ontwikkelingen. 
+  * We houden elkaar op de hoogte van de ontwikkelingen.
+## 24 juni 2019 Bezoek Schermerhorn
+   *  Coos, John (muskusratbestrijding), Tjeerd, Daan (Technologiecentrum), Han, Rob.
+   *  Bezoek aan Schermerpolder en Eilandpolder (varen).
 
