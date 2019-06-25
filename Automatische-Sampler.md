@@ -23,5 +23,12 @@
         *  Grote boten; diesel intercoolers, 30 cm diep. Komt ongeveer overal doorheen, maar wervelt de bodem op een heftige manier op.
         *  Middenmaat boot met buitenboord motor, diepgang > 30cm door motor;
         *  Canadese kano, 12-13 cm diepgang, John is een halve tot een hele dag met de kano weg. Als je niet speurt is 10 km varen per dag met een electromotor makkelijk haalbaar. Lang niet alle wateren in de Schermer en in de Eilandpolder zijn met de kano bevaarbaar.
-   *  Bezoek aan Schermerpolder en Eilandpolder (varen).
+        *  Er liggen 2 jet vaartuigen maar die werken niet (Chinees, geen onderdelen te krijgen). Bovendien maakten ze een ontzettende herrie.
+        *  Electrische kano van Coos is momenteel kapot.
+        *  Coos: met de hengel kun je met z'n tweeen nu per dag 5 km kade sampelen.
+   *  Bezoek aan Schermerpolder 
+        *  Kavels zijn opgedeeld in 120 * 800 m. De 120 m stukken zijn goed bevaarbaar, brede tocht van 4-5 m. De kavelsloten zijn 1 m en met een kano niet bevaarbaar. Schouw: 1x per jaar, aan het einde van de zomer zijn de sloten helemaal dichtgegroeid. Er zitten wel muskusratten.
+ 
+
+en Eilandpolder (varen).
 
