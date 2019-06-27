@@ -29,8 +29,8 @@
    *  Bezoek aan Schermerpolder 
         *  Kavels zijn opgedeeld in 120 * 800 m. De 120 m stukken zijn goed bevaarbaar, brede tocht van 4-5 m. De kavelsloten zijn 1 m (foto's rechts) en met een kano niet bevaarbaar. Schouw: 1x per jaar, aan het einde van de zomer zijn de sloten helemaal dichtgegroeid. Er zitten wel muskusratten. ![](https://github.com/rauwerda/MBR-UvA/blob/master/Schermerhorn1.png)
         *  Coos en John gaan er nu vanuit dat deze kleine kavelsloten ook bemonsterd gaan worden. Dit heeft gevolgen voor de organisatie van het bemonsteren. 
-   *  Bezoek aan de Eilandpolder (varen).
-        *  Eilandpolder heeft veel meer brede wateren, die echter niet allemaal bevaarbaar zijn. Ook in brede vaarten kan maar 10 cm water staan, daaronder prut zodat je er met een kano niet doorheen komt (zie foto linksboven).
+   *  Bezoek aan de Eilandspolder (varen).
+        *  Eilandspolder heeft veel meer brede wateren, die echter niet allemaal bevaarbaar zijn. Ook in brede vaarten kan maar 10 cm water staan, daaronder prut zodat je er met een kano niet doorheen komt (zie foto linksboven).
         *  Op veel plekken is het zelfs lastig met een hengel te bemonsteren omdat er erg veel riet langs de kant staat (foto rechtsboven).
         *  Aanwezigheid van muskusratten wordt vastgesteld met knaagsporen (foto linksonder), waarna met een stok met een balletje eraan wordt gepoogd de ingang van de bouw te vinden. Het lijkt erop dat honden geur van muskusratten (klier muskusrat geeft sterke geur af) toch kunnen ruiken, zelfs als de beesten zich voornamelijk onder water bevinden. Aan een vangmethode met honden wordt gewerkt. Uiteindelijk worden de beesten met vallen gevangen. Er worden meer jongere beesten dan oudere beesten gevangen, wellicht omdat de oudere de vallen weten te vermijden (leren). Onlangs werd duidelijk aan de hand van gebitonderzoek dat muskusratten wel 9 jaar oud kunnen worden.  ![](https://github.com/rauwerda/MBR-UvA/blob/master/Schermerhorn2.png)
         *  Het gevaren traject, opgenomen met de gps tracker (Tjeerd): foto rechtsonder.
