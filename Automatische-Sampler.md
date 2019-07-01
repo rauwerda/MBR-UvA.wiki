@@ -35,3 +35,6 @@
         *  Aanwezigheid van muskusratten wordt vastgesteld met knaagsporen (foto linksonder), waarna met een stok met een balletje eraan wordt gepoogd de ingang van de bouw te vinden. Het lijkt erop dat honden geur van muskusratten (klier muskusrat geeft sterke geur af) toch kunnen ruiken, zelfs als de beesten zich voornamelijk onder water bevinden. Aan een vangmethode met honden wordt gewerkt. Uiteindelijk worden de beesten met vallen gevangen. Er worden meer jongere beesten dan oudere beesten gevangen, wellicht omdat de oudere de vallen weten te vermijden (leren). Onlangs werd duidelijk aan de hand van gebitonderzoek dat muskusratten wel 9 jaar oud kunnen worden.  ![](https://github.com/rauwerda/MBR-UvA/blob/master/Schermerhorn2.png)
         *  Het gevaren traject, opgenomen met de gps tracker (Tjeerd): foto rechtsonder.
 
+## Twee links van Wim: 
+*  [varende autosampler](https://clearpathrobotics.com/heron-unmanned-surface-vessel/)
+*  [peristaltic water sampling kit]( https://shop.spheredrones.com.au/products/custom-solutions-peristaltic-water-sampling-unit-for-m600-series-inc-switch-electronics)
