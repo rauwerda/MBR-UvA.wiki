@@ -38,3 +38,14 @@
 ## 1 juli 2019: Twee links van Wim: 
 *  [varende autosampler](https://clearpathrobotics.com/heron-unmanned-surface-vessel/)
 *  [peristaltic water sampling kit]( https://shop.spheredrones.com.au/products/custom-solutions-peristaltic-water-sampling-unit-for-m600-series-inc-switch-electronics)
+
+## 2 juli 2019 - overleg Daan, Tjeerd, Han voortgang
+*  in eerste instantie wordt aan de sampler voor op een boot gewerkt.
+*  begroting tot eerste prototype (in Pelican koffertje, de pelliphase) volgt vandaag of morgen.
+*  er worden 2 prototypes gebouwd: een om op de UvA mee te experimenteren en 1 voor een waterschap.
+*  na het testen van het prototype kan een definitiever apparaatje gemaakt worden (beta versie);
+*  inlaatfilter: nylon mesh, 0.1 - 0.5 mm, wisselbaar - testen (MAD) wat werkt i.v.m. eDNA;
+*  koppeling aan QR code: kan op elk moment aangebouwd worden, voor nu even laten zitten, leidt teveel af;
+*  grootte accu: testen en als het kan schakelbare en verwisselbare accu's gebruiken;
+*  bouw prototype eerder kwestie van weken dan van maanden, hopelijk in juli wat tastbaars klaar.
+*  inlaat: dobber met loodje, gewoon uit de boot hangen.
