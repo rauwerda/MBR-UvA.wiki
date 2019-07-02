@@ -41,7 +41,7 @@
 
 ## 2 juli 2019 - overleg Daan, Tjeerd, Han voortgang
 *  in eerste instantie wordt aan de sampler voor op een boot gewerkt.
-*  begroting tot eerste prototype (in Pelican koffertje, de pelliphase) volgt vandaag of morgen.
+*  begroting tot eerste prototype (in Pelican koffertje, de peliphase) volgt vandaag of morgen.
 *  er worden 2 prototypes gebouwd: een om op de UvA mee te experimenteren en 1 voor een waterschap.
 *  na het testen van het prototype kan een definitiever apparaatje gemaakt worden (beta versie);
 *  inlaatfilter: nylon mesh, 0.1 - 0.5 mm, wisselbaar - testen (MAD) wat werkt i.v.m. eDNA;
