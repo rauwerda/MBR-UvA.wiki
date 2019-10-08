@@ -49,3 +49,8 @@
 *  grootte accu: testen en als het kan schakelbare en verwisselbare accu's gebruiken;
 *  bouw prototype eerder kwestie van weken dan van maanden, hopelijk in juli wat tastbaars klaar.
 *  inlaat: dobber met loodje, gewoon uit de boot hangen.
+
+## 12 septemmber 2019 - 1ste proef autosampler
+*  lopend getest; afgesproken binnenkort varende test.
+*  apparaat neemt automatisch een sample op signaal van GPS, zoals afgesproken.
+  
