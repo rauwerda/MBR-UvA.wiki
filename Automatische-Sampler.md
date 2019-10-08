@@ -60,5 +60,7 @@
     *  Voor de loopmodus zou op het moment dat de afstand bereikt is een piepje moeten afgaan. Vervolgens de monstername met een knopje handmatig verrichten. Nadeel van de huidige procedure is dat je de inlaat voortdurend door het water moet slepen.
     *  Fles aan de bedieningskoffer zou gekanteld moeten kunnen worden.
     *  Flushen zou door continue drukken moeten kunnen bewerkstelligd worden. Nu moet je te vaak op de knop drukken voor een volledig flush.
+    *  Na afloop de GPS track bekeken; op het oog heeft deze een zeer grote precisie.
+    *  Afspraak Wim en Tjeerd op een live vaarproef te organiseren.
     *  Han schrijft handmatige monstername case uit.  
   
