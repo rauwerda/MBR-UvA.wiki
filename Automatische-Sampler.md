@@ -53,4 +53,5 @@
 ## 12 septemmber 2019 - 1ste proef autosampler
 *  lopend getest; afgesproken binnenkort varende test.
 *  apparaat neemt automatisch een sample op signaal van GPS, zoals afgesproken.
+![](https://github.com/rauwerda/MBR-UvA/blob/master/test1.png)
   
