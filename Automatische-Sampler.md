@@ -54,4 +54,11 @@
 *  lopend getest; afgesproken binnenkort varende test.
 *  apparaat neemt automatisch een sample op signaal van GPS, zoals afgesproken.
 ![](https://github.com/rauwerda/MBR-UvA/blob/master/test1.png)
+*  Nabespreking:
+    *  Microcontroller is ESP32
+    *  Als mogelijkheid om op terug te vallen: handmatige sampling moet mogelijk zijn.
+    *  Voor de loopmodus zou op het moment dat de afstand bereikt is een piepje moeten afgaan. Vervolgens de monstername met een knopje handmatig verrichten. Nadeel van de huidige procedure is dat je de inlaat voortdurend door het water moet slepen.
+    *  Fles aan de bedieningskoffer zou gekanteld moeten kunnen worden.
+    *  Flushen zou door continue drukken moeten kunnen bewerkstelligd worden. Nu moet je te vaak op de knop drukken voor een volledig flush.
+    *  Han schrijft handmatige monstername case uit.  
   
