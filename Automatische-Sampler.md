@@ -66,4 +66,7 @@
 *  Na afloop de GPS track bekeken; op het oog heeft deze een zeer grote precisie.
 *  Afspraak Wim en Tjeerd op een live vaarproef te organiseren.
 *  Han schrijft handmatige monstername case uit.  
+
+## September 2019 - Varende test
+![](https://github.com/rauwerda/MBR-UvA/blob/master/varende.test.png)
   
