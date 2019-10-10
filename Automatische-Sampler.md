@@ -69,5 +69,5 @@
 
 ## September 2019 - Varende test
 ![](https://github.com/rauwerda/MBR-UvA/blob/master/varende.test.png)
-![](http://genseq-h0.science.uva.nl/download/UvW-MBR/example.png)
+
   
