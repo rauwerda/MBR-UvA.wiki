@@ -69,6 +69,6 @@
 
 ## September 2019 - Varende test
 ![](https://github.com/rauwerda/MBR-UvA/blob/master/varende.test.png)
-[filmje varende monstername](http://genseq-h0.science.uva.nl/download/UvW-MBR/20190919_102326.mp4)
+*  Bij snel varen kan de monstername inlaat boven water uitkomen: [filmje varende monstername](http://genseq-h0.science.uva.nl/download/UvW-MBR/20190919_102326.mp4)
 
   
