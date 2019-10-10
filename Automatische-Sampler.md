@@ -57,7 +57,7 @@
 
 ###  Nabespreking:
 
-*  Microcontroller is ESP32
+*  Microcontroller is ESP32 [ESP32-hardware](https://www.espressif.com/en/products/hardware/esp32/overview)
 *  Als mogelijkheid om op terug te vallen: handmatige sampling moet mogelijk zijn.
 *  Voor de loopmodus zou op het moment dat de afstand bereikt is een piepje moeten afgaan. Vervolgens de monstername met een knopje handmatig verrichten. Nadeel van de huidige procedure is dat je de inlaat voortdurend door het water moet slepen.
 *  Fles aan de bedieningskoffer zou gekanteld moeten kunnen worden.
