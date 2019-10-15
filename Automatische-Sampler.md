@@ -71,4 +71,10 @@
 ![](https://github.com/rauwerda/MBR-UvA/blob/master/varende.test.png)
 *  Bij snel varen kan de monstername inlaat boven water uitkomen: [filmje varende monstername](http://genseq-h0.science.uva.nl/download/UvW-MBR/20190919_102326.mp4)
 
+## 15 oktober 2019 - Monstername te voet.
+*  We concluderen dat de juistheid van de koppeling van de QR code aan de opgenomen track in de software van de bemonsterings app moet worden opgenomen.
+*  Het zou nodig kunnen zijn dat het systeem voor het starten van de track moet worden gevuld. Navragen bij Tjeerd of monstername mogelijk is vanuit een met lucht gevuld systeem.
+*  We houden ons voorlopig aan een halve literfles. Mocht het nodig zijn dat toch grotere samples moeten worden genomen kan dit t.z.t. in een rugzak-systeem worden opgelost.
+*  Het voorlopige protocol voor monstername te voet is [hier.](http://genseq-h0.science.uva.nl/download/UvW-MBR/Monstername_te_voet.v2.docx)
+
   
