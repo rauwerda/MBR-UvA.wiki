@@ -77,4 +77,24 @@
 *  We houden ons voorlopig aan een halve literfles. Mocht het nodig zijn dat toch grotere samples moeten worden genomen kan dit t.z.t. in een rugzak-systeem worden opgelost.
 *  Het voorlopige protocol voor monstername te voet is [hier.](http://genseq-h0.science.uva.nl/download/UvW-MBR/Monstername_te_voet.v2.docx)
 
+## 21 oktober 2019 - Monstername per boot
+*  Het voorlopige protocol voor monstername uit een vaartuig is [hier.](http://genseq-h0.science.uva.nl/download/UvW-MBR/Monstername_vanuit_boot_v1.docx)
+*  Voor discussie morgen met Tjeerd:
+    *  Software weer terugzetten naar sampling (i.p.v. demo mode)
+    *  Volgende week of de week daarna eerste echte test, daarvoor indien mogelijk:
+        *  Schakelaar i.p.v. stekkertjes voor inschakelen
+        *  Schakelaar liefst aan de buitenkant van de koffer
+        *  Instellen sampling op 0.5 l /km.
+        *  Liefst een keuzeprotocol: 0.5l/5.0k; 0.5l/2.5k; 0.5l/1.33k en 0.5l/1.0k (zie ook protocol).
+*  Discussie combineren vaar- en loop monstername
+    *   Combineren in 1 fles (1 apparaat) heeft nadeel van
+        *  Gepruts met slangetjes in het veld
+        *  Je moet iets met het volume in de beide apparaten (de laatste samples zitten altijd in de slang, bij lopen is dit aanzienlijk)
+    *  Het lijkt ook niet veel uit te maken, zolang je maar
+        *  in blokken blijft werken (A en B op de figuur)
+        *  je de monsternames afsluit als het je klaar ben met het blok (het hoeft niet altijd een halve liter sample te zijn)
+    *  Door te kijken waar in beide samples een plus optreedt kun je vaak, maar niet altijd een indicatie krijgen van de locatie.
+    *  Het is relatief, want bij een positief sample moet je alsnog gaan zoeken. 
+[combinatie varen-lopen](http://genseq-h0.science.uva.nl/download/UvW-MBR/IMG_20191021_135740.jpg)
+
   
