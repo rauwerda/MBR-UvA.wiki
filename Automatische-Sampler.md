@@ -95,6 +95,6 @@
         *  je de monsternames afsluit als het je klaar ben met het blok (het hoeft niet altijd een halve liter sample te zijn)
     *  Door te kijken waar in beide samples een plus optreedt kun je vaak, maar niet altijd een indicatie krijgen van de locatie.
     *  Het is relatief, want bij een positief sample moet je alsnog gaan zoeken. 
-[combinatie varen-lopen](http://genseq-h0.science.uva.nl/download/UvW-MBR/IMG_20191021_135740.jpg)
+![combinatie varen-lopen](http://genseq-h0.science.uva.nl/download/UvW-MBR/IMG_20191021_135740.jpg)
 
   
