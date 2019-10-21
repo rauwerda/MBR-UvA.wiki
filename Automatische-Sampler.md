@@ -92,9 +92,10 @@
         *  Je moet iets met het volume in de beide apparaten (de laatste samples zitten altijd in de slang, bij lopen is dit aanzienlijk)
     *  Het lijkt ook niet veel uit te maken, zolang je maar
         *  in blokken blijft werken (A en B op de figuur)
+        *  <figure><img src="http://genseq-h0.science.uva.nl/download/UvW-MBR/IMG_20191021_135740.jpg" height="300" width="400"><figcaption><BR>Parallelle monstername te voet en varend</figcaption> </figure>
         *  je de monsternames afsluit als het je klaar ben met het blok (het hoeft niet altijd een halve liter sample te zijn)
     *  Door te kijken waar in beide samples een plus optreedt kun je vaak, maar niet altijd een indicatie krijgen van de locatie.
     *  Het is relatief, want bij een positief sample moet je alsnog gaan zoeken. 
-*  <figure><img src="http://genseq-h0.science.uva.nl/download/UvW-MBR/IMG_20191021_135740.jpg" height="300" width="400"><figcaption><BR>Parallelle monstername te voet en varend</figcaption> </figure>
+
 
   
