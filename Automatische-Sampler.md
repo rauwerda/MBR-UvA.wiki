@@ -97,5 +97,24 @@
     *  Door te kijken waar in beide samples een plus optreedt kun je vaak, maar niet altijd een indicatie krijgen van de locatie.
     *  Het is relatief, want bij een positief sample moet je alsnog gaan zoeken. 
 
+## 22 oktober - Van Proof of Concept naar Beta versie
+
+*  Aanwezig Daan, Tjeerd, Han
+*  Huidige Proof of Concept Pelican Case is definitief en wordt niet verder ontwikkeld.
+    *  Voor komende praktijktest wordt er software voor een 0.5l / 1 km traject opgezet (uiterlijk 29 oktober).
+*  Er gaan twee testen uitgevoerd worden:
+    *  Hoeveel minder zuigen we vanuit een lege slang op (slang 6m)
+    *  Hoe leeg krijgen we de slang als we legen in de fles.
+*  Geen track-id tonen in de user interface, koppeling van track uit de autosampler aan de track in de MBR database handmatig (het zullen hooguit 6 a 7 tracks zijn, eventuele fouten bij invoer zijn altijd traceerbaar). 
+*  We hebben een concept voor de user interface gemaakt:  
+*  <figure><img src="http://genseq-h0.science.uva.nl/download/UvW-MBR/20191022_130321.jpg" height="300" width="400"></figure> 
+*  Voor de transparante behuizing is condens mogelijk een issue.
+*  Aan/uit schakelaar aan de buitenkant mag niet makkelijk per ongeluk omgezet kunnen worden.
+*  Met 3 knoppen + aan/uit schakelaar kan het geheel vormgegeven worden; de klep in de PoC kan achterwege blijven.
+*  Bovenstaande gaat uit van het slagen van de genoemde 2 tests. 
+*  Loopmodus: 
+    *  alarm bij bereiken monsterpunt moet kunnen worden uitgezet
+    *  bij monstername na geplande punt gaat volgend alarm af gemeten vanaf geplande punt en niet vanaf monsterpunt.
+    *  plaatsing GPS antenne bij loopmodus vereist aandacht, zeker als module in rugzak zit. 
 
   
