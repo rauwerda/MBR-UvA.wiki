@@ -123,4 +123,22 @@
 *  5 x 1 km trajecten gevaren met een motorboot (Coos & Ron)
 *  Samplevolume ingesteld op 0.5 l/km
 
+#Test resultaten
 [filmpje POC veldtest](http://genseq-h0.science.uva.nl/download/UvW-MBR/Autosampler_test_Slotervaart_Coos_7nov2019.MP4)
+*  start knop instructie in handleiding duidelijker
+*  4 x  1 km trajecten duren elk bij een vaarsnelheid van ~5 km/u ongeveer 10 min; dus 20-25 km/dag is mogelijk.
+*  bij 2e monster is route onderbroken (met stop/start)
+*  montage dop op fles: beter los want schroeven is lastig met een kort slangetje tussen koffer en deksel
+*  piepje handig, maar niet goed hoorbaar met deksel dicht
+*  verstopte aanzuiging ->  signaal?
+*  slepen: verzamelt waterplanten -> puntmetingen, autom. onderdompelen?
+*  aan het eind van het laatste traject raakte de "buitenboordhengel" een paaltje en het zeefje brak los
+*  hengelinstallatie moet helemaal binnen boord te halen zijn i.v.m. zeer smalle doorgangen (bv brug)
+*  felgekleurde sticker op samplemond -> volgen diepte i.v.m. vuilheid water en planten
+*  filtermond fixeren op buis i.p.v. los bungelen
+*  reserveonderdelen voor zaken die in de praktijk stuk gaan/slijten
+*  bij locatie sample 4 waren sporen te zien.
+*  rond de bouw is een apart sampleschema gebruikt omdat het water onderbroken was door een duiker waar niet door/omheen gevaren kon worden. Er is gekozen dit trajecten als twee losse trajecten links en rechts van de bouw te samplen. Deze zijn verzameld in dezelfde 500 ml pool. Situatieschets:
+<figure><img src="http://genseq-h0.science.uva.nl/download/UvW-MBR/sample4_slotervaart_situatieschets.jpg" height="302" width="403"></figure> 
+*  Coos heeft een concept hengelmechanisme gemaakt:
+<figure><img src="http://genseq-h0.science.uva.nl/download/UvW-MBR/hengelmechanisme_Coos.jpg" height="302" width="403"></figure>
