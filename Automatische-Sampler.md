@@ -120,6 +120,7 @@
 
 ## 7 november - 1e veldtest POC autosampler rond Sloterplas
 
+*  DOEL: Testen POC autosampler op real-life locatie. Bij de eerste pooling test rond de Sloterplas zijn een 3-tal MuRa eDNA positieve locaties gevonden. Er zijn een aantal MuRatten gevangen. De huidige sampling is gedaan als nacontrole waarbij gekozen is voor kleinere 1 km trajecten.
 *  5 x 1 km trajecten gevaren met een motorboot (Coos & Ron)
 *  Samplevolume ingesteld op 0.5 l/km
 
