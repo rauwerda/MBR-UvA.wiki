@@ -139,7 +139,7 @@
 *  reserveonderdelen voor zaken die in de praktijk stuk gaan/slijten
 *  bij locatie sample 4 waren sporen te zien.
 *  rond de bouw is een apart sampleschema gebruikt omdat het water onderbroken was door een duiker waar niet door/omheen gevaren kon worden. Er is gekozen dit trajecten als twee losse trajecten links en rechts van de bouw te samplen. Deze zijn verzameld in dezelfde 500 ml pool. Situatieschets:
-<figure><img src="http://genseq-h0.science.uva.nl/download/UvW-MBR/sample4_slotervaart_situatieschets.jpg" height="302" width="403"></figure> 
-*  Coos heeft een hengelmechanisme gemaakt:
+<figure><img src="http://genseq-h0.science.uva.nl/download/UvW-MBR/sample4_slotervaart_situatieschets.jpr" height="302" width="403"></figure>
 
+*  Coos heeft een hengelmechanisme gemaakt:
 <figure><img src="http://genseq-h0.science.uva.nl/download/UvW-MBR/hengelmechanisme_Coos.jpg" height="302" width="403"> </figure>
