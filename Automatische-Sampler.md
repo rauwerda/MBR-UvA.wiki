@@ -121,5 +121,5 @@
 
 *  5 x 1 km trajecten gevaren met een motorboot (Coos & Ron)
 *  Samplevolume ingesteld op 0.5 l/km
-<figure><img src="https://github.com/rauwerda/MBR-UvA/blob/master/Sloltervaart_still.jpg" height="300" width="400"></figure>
-<video src="https://github.com/rauwerda/MBR-UvA/blob/master/Autosampler%20test%20slotervaart%20Coos%20-%207%20nov%202019.MP4" poster="https://github.com/rauwerda/MBR-UvA/blob/master/Sloltervaart_still.jpg" width="320" height="200" controls preload></video>
+<figure><img src="http://genseq-h0.science.uva.nl/download/UvW-MBR/Sloltervaart_still.jpg" height="300" width="400"></figure>
+<video src="http://genseq-h0.science.uva.nl/download/UvW-MBR/Autosampler_test_Slotervaart_Coos_7nov2019.MP4" poster="https://github.com/rauwerda/MBR-UvA/blob/master/Sloltervaart_still.jpg" width="320" height="200" controls preload></video>
