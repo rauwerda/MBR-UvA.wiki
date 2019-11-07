@@ -70,6 +70,7 @@
 ## September 2019 - Varende test
 ![](https://github.com/rauwerda/MBR-UvA/blob/master/varende.test.png)
 *  Bij snel varen kan de monstername inlaat boven water uitkomen: [filmje varende monstername](http://genseq-h0.science.uva.nl/download/UvW-MBR/20190919_102326.mp4)
+<video src="http://genseq-h0.science.uva.nl/download/UvW-MBR/20190919_102326.mp4" width="320" height="200" controls preload></video>
 
 ## 15 oktober 2019 - Monstername te voet.
 *  We concluderen dat de juistheid van de koppeling van de QR code aan de opgenomen track in de software van de bemonsterings app moet worden opgenomen.
@@ -121,5 +122,4 @@
 
 *  5 x 1 km trajecten gevaren met een motorboot (Coos & Ron)
 *  Samplevolume ingesteld op 0.5 l/km
-<figure><img src="http://genseq-h0.science.uva.nl/download/UvW-MBR/Sloltervaart_still.jpg" height="300" width="400"></figure>
 <video src="http://genseq-h0.science.uva.nl/download/UvW-MBR/Autosampler_test_Slotervaart_Coos_7nov2019.MP4" poster="https://github.com/rauwerda/MBR-UvA/blob/master/Sloltervaart_still.jpg" width="320" height="200" controls preload></video>
