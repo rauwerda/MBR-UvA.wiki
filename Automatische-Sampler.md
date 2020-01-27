@@ -149,7 +149,7 @@
 
 *  Aanwezig: Daan, Tjeerd, Han, Rob & Mirjam
 
-*Pomp:
+* Pomp:
  * Kleinere pomp heeft maximale pompsnelheid 170 ml/min > dan proof of concept pomp
  * Pomp komt aan buitenkant behuizing
  * Onderdeel dat verstopt kan raken makkelijk te vervangen
@@ -164,12 +164,12 @@
  * Geconcludeerd dat afwijking op traject van 5km minimaal is, Beta-versie zonder flowmeter
  * Spoelvolume/tijd van tevoren geprogrammeerd
 
-*Accu
+* Accu
  * 1 fles volpompen ~1 Wh
  * Grootste energieverbruik processor, GPS, display etc.
  * 55Wh accu nodig
 
-*Behuizing\elektronica 
+* Behuizing\elektronica 
  * Voorzien van waterbestendige knoppen die niet per ongeluk in gedrukt kunnen worden
  * Aan/uit knop beveiliging tegen uitzetten wanneer nog bemonsterd wordt
  * Scherm hoge resolutie in zonlicht leesbaar
@@ -187,7 +187,7 @@
 <figure><img src="http://genseq-h0.science.uva.nl/download/UvW-MBR/Autosampler_impression_Menus.jpg" height="461" width="881"> </figure>
 
 
-*Slangen
+* Slangen
  * Diameter slang belangrijk
  * Grote diameter = meer lucht in slang. Bovendien werkt starten vanuit leeg niet en lukt leegpompen zonder water niet.
  * Binnen diameter ~2.7 mm
@@ -200,7 +200,7 @@
  * Optimale grote bepalen; MAD test of gekozen mesh het signaal negatief beïnvloedt.
  * Mogelijkheid makkelijk schoon te maken filter
 
-*Veiligheid
+* Veiligheid
  * Nadenken over veiligheids-issues. Belangrijkste element: accu
  * Goede lader alleen deze gebruiken, opnemen in handleiding
  * Fouten (bijv. spoelen met de monstermond in het water) kunnen nog steeds gemaakt worden. Daarom moet er een handleiding komen. 
@@ -209,12 +209,12 @@
  * Gebruik lopend
  * Data upload
 
-*Planning
+* Planning
  * Testen betaversie tussen Februari & Mei
  * Bij voorkeur versies voor varen klaar 1 mei
   *  Aantal units, grens 10
 
-*Experimenten/taken
+* Experimenten/taken
  * Bepalen spoelvolume buis + filter om crosscontaminatie te voorkomen (MAD)
  * Bepalen porie grote filter (MAD)
  * Handleiding maken
