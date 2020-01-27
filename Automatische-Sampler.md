@@ -150,74 +150,74 @@
 *  Aanwezig: Daan, Tjeerd, Han, Rob & Mirjam
 
 * Pomp:
- * Kleinere pomp heeft maximale pompsnelheid 170 ml/min > dan proof of concept pomp
- * Pomp komt aan buitenkant behuizing
- * Onderdeel dat verstopt kan raken makkelijk te vervangen
- * Begin traject lucht in slang
- * 93% verwacht volume opgezogen totdat alle lucht uit slang van 6m
- * Eind traject water achter in slang bij leegpompen
- * 4ml blijft achter (~ helft van het laatste sample)
- * Flowmeter getest om ongemerkt falen van de sampling te kunnen detecteren
- * Flowmeter loopt vast op vervuiling
- * Resulteert in nog grotere afwijking
- * Andere flowmeter duurder en groter
- * Geconcludeerd dat afwijking op traject van 5km minimaal is, Beta-versie zonder flowmeter
- * Spoelvolume/tijd van tevoren geprogrammeerd
+  * Kleinere pomp heeft maximale pompsnelheid 170 ml/min > dan proof of concept pomp
+  * Pomp komt aan buitenkant behuizing
+  * Onderdeel dat verstopt kan raken makkelijk te vervangen
+  * Begin traject lucht in slang
+  * 93% verwacht volume opgezogen totdat alle lucht uit slang van 6m
+  * Eind traject water achter in slang bij leegpompen
+  * 4ml blijft achter (~ helft van het laatste sample)
+  * Flowmeter getest om ongemerkt falen van de sampling te kunnen detecteren
+  * Flowmeter loopt vast op vervuiling
+  * Resulteert in nog grotere afwijking
+  * Andere flowmeter duurder en groter
+  * Geconcludeerd dat afwijking op traject van 5km minimaal is, Beta-versie zonder flowmeter
+  * Spoelvolume/tijd van tevoren geprogrammeerd
 
 * Accu
- * 1 fles volpompen ~1 Wh
- * Grootste energieverbruik processor, GPS, display etc.
- * 55Wh accu nodig
+  * 1 fles volpompen ~1 Wh
+  * Grootste energieverbruik processor, GPS, display etc.
+  * 55Wh accu nodig
 
 * Behuizing\elektronica 
- * Voorzien van waterbestendige knoppen die niet per ongeluk in gedrukt kunnen worden
- * Aan/uit knop beveiliging tegen uitzetten wanneer nog bemonsterd wordt
- * Scherm hoge resolutie in zonlicht leesbaar
- * Behuizing spatbestendig
- * Eventueel silica tegen condensvorming
- * USB contrastekker binnen in de behuizing voor uitlezen data m.b.v. USB kabel
- * Buzzer die elke 100m afgaat
- * Elke 100m vanaf begin traject, niet 100m vanaf vorig bemonsterpunt
- * Geluidsvolume instelbaar
- * Aansluiting besturing voor lopend bemonsteren
- * Basissysteem varen lopen identiek
- * GPS antenne aansluiting (stekker op behuizing) voor lopen en eventueel andere situaties
+  * Voorzien van waterbestendige knoppen die niet per ongeluk in gedrukt kunnen worden
+  * Aan/uit knop beveiliging tegen uitzetten wanneer nog bemonsterd wordt
+  * Scherm hoge resolutie in zonlicht leesbaar
+  * Behuizing spatbestendig
+  * Eventueel silica tegen condensvorming
+  * USB contrastekker binnen in de behuizing voor uitlezen data m.b.v. USB kabel
+  * Buzzer die elke 100m afgaat
+  * Elke 100m vanaf begin traject, niet 100m vanaf vorig bemonsterpunt
+  * Geluidsvolume instelbaar
+  * Aansluiting besturing voor lopend bemonsteren
+  * Basissysteem varen lopen identiek
+  * GPS antenne aansluiting (stekker op behuizing) voor lopen en eventueel andere situaties
 
-*schema van menu autosampler gemaakt door Tjeerd:
+*schema van menu autosampler (Tjeerd):
 <figure><img src="http://genseq-h0.science.uva.nl/download/UvW-MBR/Autosampler_impression_Menus.jpg" height="461" width="881"> </figure>
 
 
 * Slangen
- * Diameter slang belangrijk
- * Grote diameter = meer lucht in slang. Bovendien werkt starten vanuit leeg niet en lukt leegpompen zonder water niet.
- * Binnen diameter ~2.7 mm
- * Vraag aanhechting DNA slang
- * Spoel volume slang voor verwijdering DNA: experiment doen (MAD)
+   * Diameter slang belangrijk
+   * Grote diameter = meer lucht in slang. Bovendien werkt starten vanuit leeg niet en lukt leegpompen zonder water niet.
+   * Binnen diameter ~2.7 mm
+   * Vraag aanhechting DNA slang
+   * Spoel volume slang voor verwijdering DNA: experiment doen (MAD)
 
 * Filters
- * Nu 100 micron filters (geschat) 
- * Tjeerd zoekt wat filters uit. 
- * Optimale grote bepalen; MAD test of gekozen mesh het signaal negatief beïnvloedt.
- * Mogelijkheid makkelijk schoon te maken filter
+   * Nu 100 micron filters (geschat) 
+   * Tjeerd zoekt wat filters uit. 
+   * Optimale grote bepalen; MAD test of gekozen mesh het signaal negatief beïnvloedt.
+   * Mogelijkheid makkelijk schoon te maken filter
 
 * Veiligheid
- * Nadenken over veiligheids-issues. Belangrijkste element: accu
- * Goede lader alleen deze gebruiken, opnemen in handleiding
- * Fouten (bijv. spoelen met de monstermond in het water) kunnen nog steeds gemaakt worden. Daarom moet er een handleiding komen. 
- * Klaarmaken voor gebruik
- * Gebruik in de boot
- * Gebruik lopend
- * Data upload
+   * Nadenken over veiligheids-issues. Belangrijkste element: accu
+   * Goede lader alleen deze gebruiken, opnemen in handleiding
+   * Fouten (bijv. spoelen met de monstermond in het water) kunnen nog steeds gemaakt worden. Daarom moet er een handleiding komen. 
+   * Klaarmaken voor gebruik
+   * Gebruik in de boot
+   * Gebruik lopend
+   * Data upload
 
 * Planning
- * Testen betaversie tussen Februari & Mei
- * Bij voorkeur versies voor varen klaar 1 mei
-  *  Aantal units, grens 10
+   * Testen betaversie tussen Februari & Mei
+   * Bij voorkeur versies voor varen klaar 1 mei
+       * Aantal units, grens 10
 
 * Experimenten/taken
- * Bepalen spoelvolume buis + filter om crosscontaminatie te voorkomen (MAD)
- * Bepalen porie grote filter (MAD)
- * Handleiding maken
- * Mirjam maakt gebruiksvriendelijke handleiding, Tjeerd & Daan leveren waar nodig info
- * Kostenberekening onderdelen etc. (TD)
- * Inschatting planning testen beta versie & levering units voor varen en lopen (TD)
+   * Bepalen spoelvolume buis + filter om crosscontaminatie te voorkomen (MAD)
+   * Bepalen porie grote filter (MAD)
+   * Handleiding maken
+   * Mirjam maakt gebruiksvriendelijke handleiding, Tjeerd & Daan leveren waar nodig info
+   * Kostenberekening onderdelen etc. (TD)
+   * Inschatting planning testen beta versie & levering units voor varen en lopen (TD)
