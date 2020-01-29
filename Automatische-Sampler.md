@@ -215,7 +215,7 @@
        * Aantal units, grens 10
 
 * Experimenten/taken
-   * Bepalen spoelvolume buis + filter om crosscontaminatie te voorkomen (MAD)
+   * Bepalen spoelvolume buis + filter om crosscontaminatie te voorkomen (MAD) (not needed)
    * Bepalen porie grote filter (MAD)
    * Handleiding maken
    * Mirjam maakt gebruiksvriendelijke handleiding, Tjeerd & Daan leveren waar nodig info
