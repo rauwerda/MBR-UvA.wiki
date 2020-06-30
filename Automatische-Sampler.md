@@ -221,3 +221,52 @@
    * Mirjam maakt gebruiksvriendelijke handleiding, Tjeerd & Daan leveren waar nodig info
    * Kostenberekening onderdelen etc. (TD)
    * Inschatting planning testen beta versie & levering units voor varen en lopen (TD)
+
+
+## 29-06-2020, Notulen autosampler, 2 units verbeterde versie 
+
+* Aanwezig: Tjeerd, Han, Rob, Mirjam
+
+
+* Er zit nog een grote bug in het systeem, Het programma loopt soms vast. Waarschijnlijk zit het probleem in de communicatie tussen de software en hardware. 
+* De planning is dat de autosamplers 1 Augustus beschikbaar zijn voor inzetting.
+
+**Fysieke aspecten**
+  * Het display is goed zichtbaar in zonlicht, en niet verblindend in het donker.
+  * De behuizing is erg stevig, Tjeerd kon er opstaan zonder dat het kapot ging.
+  * Er is een auxiliary connector toegevoegd om in de toekomst bijvoorbeeld besturing op afstand mogelijk te maken.
+  * Er zijn slangen van zes meter besteld voor bemonsteren.
+  * De antenne van de GPS wordt vast geplakt aan de bovenkant, maar kan er eventueel ook afgehaald worden.
+  * GPS werkt goed
+  * Er komt nog een re-design van de PCB gebaseerd op de ervaringen met deze 2 autosamplers
+  * Er is geen gevaar dat de SD-kaart vol raakt
+  * Er is met behulp van een Gore-Tex membraan een uitgang gemaakt voor het geluid
+
+**Software:**
+  * De autosampler is zo geprogrammeerd dat er elke 5 seconden een gps log punt wordt geregistreerd.
+  * Er zit een pauze functie in waarin geen samples worden genomen  maar wel door gelogd wordt.
+    * Er moet nog geregeld worden dat er direct na de pauze een monster genomen wordt.
+  * Als er geen GPS verbinding is wordt een waarschuwing gegeven
+    * Geen GPS betekend geen bemonstering
+    * De waarschuwing kan weggedrukt worden
+    * Als er weer verbinding is gaat het apparaat automatisch verder met bemonsteren 
+  * Apparaat geeft een piepje als er een monster genomen wordt
+  * Er zijn nu vier voorgeprogrammeerde afstanden voor trajecten (notulen 21 oktober 2019)
+    * Als er op verzoek andere afstanden nodig zijn dan kan dit toegevoegd worden
+  * Er komt in het groot op het scherm aan het begin en eind van het traject op het scherm een sessie code te staan.
+    * Mac adres + 4 cijfers
+  * Interface is erg duidelijk en gebruiksvriendelijk
+
+**Bemonsteringsinterval**
+  * Bemonsteringsinterval wordt gezet op 25 m
+    * Er wordt gekeken of dit korter kan.
+    * Hoe korter de afstand hoe groter de foutmarge voor gps registratie.
+      * Hoeft niet perse een probleem te zijn, want gaat om traject.
+    * Kleinere interval is gunstiger voor eDNA detectie.
+
+**Uren**
+  * Uren worden nu geschreven op SILS budget
+  * Geschat 450 uren
+    * Nu 500  uren
+    * Waarschijnlijk nog 50-100 uren nodig
+    * Overzicht wordt doorgegeven aan Han, die het naar Timo communiceert
