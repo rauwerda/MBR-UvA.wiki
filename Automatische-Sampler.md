@@ -270,3 +270,39 @@
     * Nu 500  uren
     * Waarschijnlijk nog 50-100 uren nodig
     * Overzicht wordt doorgegeven aan Han, die het naar Timo communiceert
+
+
+# 17-08-2020 Instructie meeting beta versie autosampler
+
+* Aanwezig: Tjeerd, Wim, Mirjam
+
+**Instructie**
+  * Samen met Tjeerd zijn we met 2 autosamplers een rondje door Anna's tuin gelopen
+  * De display is zeer goed zichtbaar in daglicht
+  * In het donker is het display ook goed zichtbaar door backlighting, de aan/uit knop is groen verlicht, de andere rood.
+  * De GPS verbinding is goed, mits het apparaat niet tussen de gebouwen staat
+  * De autosampler is zeer gebruiksvriendelijk.
+  * Het piepje is duidelijk hoorbaar, maar niet storend
+  * De twee trajecten kwamen zeer goed overeen, en de interval van 5 sec voor een log is voldoende
+  * In de log file staat oa: handeling (bvb slokje, pauze etc.), tijd, coordinaten.
+  * Er zit een USB SD-kaart adapter in de autosampler
+  * De lader is makkelijk in gebruik, belangrijk is dat alleen deze lader gebruikt wordt
+  * De lader kan heet worden ~60C
+  * Als het lampje op lader rood is laadt hij, groen is hij bezig met balancing, en blauw is klaar
+  * Tjeerd heeft de autosampler ondergedompled, en hij is waterdicht. Toch is het belangrijk om duidelijk te maken dat het spatwaterdicht is, en dat het niet de bedoeling is dat het apparaat ondergedompeld wordt.
+  * Op het moment wordt de sessie ID weergegeven als letter +nummer code, later wordt dit veranderd naar QR-code
+    * Vanwege het type display is het handig om tzt een Zoom meeting met de coypu app mensen en Tjeerd te hebben over de QR-codes.
+  * Elk apparaat heeft eigen ID.
+ 
+**Bespreking**
+  * Na aan leiding van de instructie is het spoelvolume aangpast van 10ml naar 20ml
+  * Op de display is voor huidig programma, de info over monster eind volume en sample interval verwijderd (blijft hetzelfde), omdat dan makkelijker te zien is dat de totale afstand veranderd wordt.
+  * Voor de filters worden nog brandstof filters besteld, om te kijken of een filter met grotere porie grote dan 100 micron, ook planten buiten houd
+  * Voor Tjeerd is het erg belangrijk dat in de begin fase duidelijke Feedback vanuit de mensen in het veld komt
+    * Het nummer van de autosampler moet doorgegeven worden bij problemen
+    *  Mirjam zal alle feedback bijhouden (bvb via extra pagina op Han's Github) en aan Tjeerd communiceren
+  * Specifieke vragen die Tjeerd heeft qua feedback voor de eerste testen:
+    * Duidelijk doorgeven welke bugs men tegen komt en wat de context was (handeling, situatie etc.)
+    * Hoe lang gaat de batterij mee?
+    * In het begin na bemonsteren de cvs files van de log opsturen
+    * Hoe accuraat is het volume?
