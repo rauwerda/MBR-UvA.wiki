@@ -306,3 +306,63 @@
     * Hoe lang gaat de batterij mee?
     * In het begin na bemonsteren de cvs files van de log opsturen
     * Hoe accuraat is het volume?
+
+
+# 2021-04-06 Bespreking autosampler & Radiografisch bootje
+
+* Aanwezig: Tjeerd, Rob, Mirjam
+
+**Autosampler**
+ * Bug in autosampler: bij indrukken middelste knop, autosampler terug naar hoofdmenu
+   * Blijkt te komen  door electrostatische ontlading (knoppen van metaal)
+   * Tjeerd gaat kijken naar mogelijkheid van kunststof knoppen
+ * afwijking in autosampler: Afwijking in volume wanneer pauze knop gebruikt wordt. Dit kan makkelijk aangepast worden
+ * Voor bemonsteren vanaf quad 6-8m slang gewenst, 6 meter kan, langer moet getest worden
+
+**Handmatig bedienen autosampler**
+ * Voor het lopend bemonsteren bij met name sloten met begroeiing langs de wal, is handmatige bediening gewenst ipv automatisch bemonsteren
+ * Elke autosampler aanpassen voor handmatig bemonsteren het meest gewenst
+ * "bomgordel"knop als bediening
+ *  Software persoon zit eerst op ander project, geschat 3 maand voor dat alles gerealiseerd is
+
+**Remote control bootje**
+
+ * Tjeerd heeft 2 bedrijven gevonden die karpervoerboten leveren die geschikt zijn om aan te passen
+ * Vraag of ze deze met alleen de hull kunnen leveren
+ * Tjeerd heeft ook naar radiografische video en besturings systemen gekeken
+   * Geschatte kosten ~800 Euro
+   * Tjeerd kan set bestellen om te testen
+ * Knelpunt: om over langere afstanden te kunnen zenden is een ontheffing nodig van Agentschap Telecom
+ * Tjeerd heeft al het een en andere uitgezocht wat betreft zendvermogen, en met ontheffingsvrij vermogen halen we misschien net de 500m
+   * Voor meer is dus een ontheffing nodig
+ 
+
+# 2021-04-13
+ * aanwezig: Tjeerd, Rob, Wim & Mirjam
+
+**Remote control bootje**
+
+ * Tjeerd is naar bedrijf Baitstar gegaan voor info
+ * Mogelijk geschikt model is Xpert van 750 euro
+ * Bootje heeft redelijke snelheid, maar kan opgevoerd worden
+ * Kan waarschijnlijk 5Km halen met huidige batterij, maar deze kan vervangen worden door krachtiger batterij
+ * Boot heeft 3 "vleugels" ligt stabieler in het water dan de testbootjes van Wim
+ * 2 schroeven
+ * Moet gewicht autosampler kunnen dragen, maar autosampler kan lichtere batterij krijgen zodat met gemak autosampler en fles er in kunnen
+ * Zit nu borstelmotor in, maar deze kan vervangen worden door krachtiger
+ * Bijgeleverd besturingssysteem red de gewenste aftand niet
+ * 1 bootje staat onder optie, als die persoon hem niet koopt kunnen wij hem kopen. Anders nieuw bootje in Mei
+ * Mochten er ooit meer bootjes gewenst zij, dan is het misschien mogelijk om de boten kaal te krijgen, voor lagere prijs.
+ * Alles met elkaar bootje bootje etc, waarschijnlijk ~1200 Euro
+
+**Autosampler**
+
+ * Tjeerd gaat kunstof knopper voor autosampler regelen
+ * Tjeerd gaat knop handmatige bediening bouwen
+ * Kijken naar optie voor waarschuwing wanneer bemonsterd moet worden, visueel of audio
+ * Autosampler houdt afstand bij vanaf vorig punt, en kan dus compenseren met hoeveel volume er opgenomen wordt
+ * Verschillende bemosnterings intervals, bvb 25, 50 en 100m
+ * De software aanpassingen maken is ongeveer een week tijd, maar de saofware engineer zit nog op ander project
+ * Tjeerd hoopt over 2 maand wat te hebben om te testen
+
+ 
