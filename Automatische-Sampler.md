@@ -365,4 +365,44 @@
  * De software aanpassingen maken is ongeveer een week tijd, maar de saofware engineer zit nog op ander project
  * Tjeerd hoopt over 2 maand wat te hebben om te testen
 
- 
+# 27-05-2021
+
+ * Aanwezig: Tjeerd, Rob & Mirjam
+
+**1e test karper voerboot**
+
+ * Foto’s en filmpje staan: MAD1000-P025-SP01 Bemonsteringsapparaten\E03 Autosampler varend remote control\images\baitstar
+ * Bootje gaat goed om met extra gewicht
+ * Snelheid ong. 3-4 Km per uur
+ * Bootje nog niet voldoende kracht om door waterplanten heen te komen
+ * Draadalg in schroeven veroorzaakt weerstand, maar makkelijk te verwijderen
+ * Huidige besturing wat lastig werkt door aan/uit wisselen met schroeven
+ * Bereik van remote control nog niet groot, kan ander syteem voor komen
+ * Bootje kan nu ongeveer 5Km op batterij
+ * Bootje kan aangepast worden, opgevoerd worden voor meer snelheid/kracht en besturing kan ook aangepast worden
+ * Getest met een drone camera, werkt op zich prima, of langer bereik gewenst is moet in veld getest worden.
+ * Teams overleg plannen met Abel voor regelen veld test
+
+ **Handmatig bemonsteren autosampler**
+
+ * Omdat kavel sloten niet aaneengesloten zijn afgezien van automatisch aan passen van de slok grote, omdat de autosampler dan de aftand tussen        sloten mee neemt, en er dan aldoor op pauze gedrukt moet worden.
+ * Test met stok. Onhandig om telkens helemaal in te trekken. Makkelijker om op 1 na langste stand te houden.
+ * Plastic knoppen op autosampler om statische elektriciteit storing op te lossen: knoppen steken beetje uit, wat in rugtas probleem op kan leveren. 
+
+# 09-06-2021
+
+**Voorbespreken veldtest**
+
+ * Aanwezig: Abel, Tjeerd & Mirjam 
+
+ * Abel voorziet dat het bootje vooral ingezet wordt in gebieden waar het moeilijk is om op een andere manier te komen, zoals bijvoorbeeld Alde Feanen.
+ * Vraag wat is zicht zonder camera? ongeveer 100m, daarna bootje lastig nog te zien.
+ * Waterplanten worden als grootste obstakel gezien
+ * Vraag hoe gaat bootje om met golfslag? Golfslag niet zo’n probleem bootje is “trimaran” en behoorlijk stabiel. Heeft eerder moeite met tegen de wind in komen.
+ * Voor handmatig bemonsteren ook lampje om sample punt aan te geven. Op quad is geluid lastig te horen.
+ * Op quad kan gebruik gemaakt worden van optie nu sample op de autosampler
+ * Voor gebruik op vliegende drone geen grote aanpassingen nodig. Is bij constructie rekening gehouden met op afstand bedienen.
+ * Nog ongeveer 2 week nodig voor software aanpassingen autosampler, daarna test.
+ * Als de quad arm klaar is wordt deze ook getest.
+ * Test in de Alde Feanen met Abel, Tjeerd en Mirjam
+ * Tjeerd prikt datum
