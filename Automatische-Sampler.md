@@ -406,3 +406,48 @@
  * Als de quad arm klaar is wordt deze ook getest.
  * Test in de Alde Feanen met Abel, Tjeerd en Mirjam
  * Tjeerd prikt datum
+
+
+# 07-07-2021
+
+**veldtest bootje & handmatig bemonsteren**
+
+ * Aanwezig: Abel, Jaap, Siebe, Thijs, Tjeerd, Mirjam
+
+**Afstand bestuurbare bootje**
+
+* Bestrijders zien de meerwaarde van het bootje vooral op plekken die ze op een ander manier niet kunnen bemonsteren.
+  * Voorbeeld de plassen in de Alde Feanen, vertakkingen van waterwegen die te small/ondiep zijn voor boot.
+* De huidige snelheid van het bootje (3-4)  is o.k.  Harder kan je hem lopend niet bij houden
+  * Kunt niet zien of fles gevuld wordt
+* Een zwaardere accu of zou handig zijn om het aantal kilometers voordat het opgeladen moet worden. Nu kunnen max 2 trajecten gedaan worden.
+* Een besturingssysteem dat een waarschuwing geeft wanneer bootje buiten bereik komt is handig.
+* Bootje oranje verven om zichtbaarheid te verbeteren
+* Voerklep onder dicht maken, nu komt er water in wat niet direct een probleem is, maar een dichtklepje kan de weerstand verminderen.
+* Bootje kon behoorlijk hard tegen de wind in varen met golfslag. 
+* Bootje was stabiel ondanks dat het gewicht nog niet optimaal verdeeld is.
+* Water planten probleem. Bootje komt niet door grote kroosvaren en draad alg heen.
+  * Rekening houden met seizoen bij inzet bootje
+  * Iets mee om draadalg en andere waterplanten uit schroeven te halen
+
+**Handmatig bemonsteren**
+
+* Software gedeelte prima, alles duidelijk en makkelijk te bedienen.
+* Piepje te zacht bij niet te horen vanaf quad, en zelfs bij lopen in niet hard genoeg
+* Voor quad zou het ideaal zijn als er een lampje op de autosampler of handvat komt om te zien wanneer bemonsteringsplek bereikt is.
+* Autosampler op pauze zetten als er op plekken gelopen gereden wordt waar niet bemonsterd wordt.
+* Handig als de autosampler aangeeft wanneer er 500ml bemonsterd is, aangezien het traject bijgehouden wordt op coypu app. 
+  * Bestrijders moeten soms traject aanpassen, en dan is volume fles handiger
+* Als er op de afstand die autosampler aangeeft niet bemonsterd kan worden, negeren. En op nu sample drukken wanneer dat wel kan.
+* Vraag: Nu ingesteld op om de 50m monster, dit houden of na om de 100m?
+* Als bemonsteringsinterval om de 50m blijft kan dan de optie 2.5Km vervangen worden voor een om de 100m programma?
+  * Bestrijders willen autosampler gebruiken om de 100m bij te houden omdat de coypu app locatie indicator niet goed werkt.
+  * Kan dit miscchien met een kleiner handzamer apparrat gedaan worden?
+* De stok wordt uitgebreid getest als ze bezig gaan. Was vergeten mee te nemen naar test locatie. Hebben we daar achter gelaten
+* Verder: luchtbubbels onder het bescherm laagje op autosampler vermoeilijkt soms het scannen
+* Ook reflectie kan inscannen QR code bemoeilijken. Proberen met veranderen grote QR code of klein bijvoorbeeld beter werkt.
+* Probleem met uitzetten autosampler.  Hoeft maar kort ingedrukt te worden, als te lang ingedrukt wordt doet hij een ander soort afsluiting. 
+* Lang vast houden bedoeld voor wanneer autosampler software vastloopt.
+  * Thijs gaat kijken of de tijd voor vasthouden aangepast kan worden zodat hij niet direct de “nood” aflsuiting doet.
+* Kunststof kapjes op knoppen prima. Echte test komt in winter wanneer luchtvochtigheid lager is
+* Vraag van TC mensen om meeting met Timo om vervolg autosampler na dit project te bespreken.
